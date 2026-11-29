@@ -1,0 +1,10 @@
+{
+  "id": "auto-alias",
+  "name": "Auto Alias",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Generate aliases (plurals, and optionally AI-derived forms) for the current note and add them to its frontmatter.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

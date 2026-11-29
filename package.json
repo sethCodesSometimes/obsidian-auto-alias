@@ -1,0 +1,23 @@
+{
+  "name": "auto-alias",
+  "version": "1.0.0",
+  "description": "Generate aliases (plurals, and optionally AI-derived forms) for the current note and add them to its frontmatter.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.js",
+    "build": "node esbuild.config.js production"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "alias"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "^1.14.4",
+    "typescript": "^5.3.0"
+  }
+}
